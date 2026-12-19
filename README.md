@@ -32,3 +32,9 @@ flutter build apk --release
 Yazı tipleri (Atkinson Hyperlegible Next, Bricolage Grotesque) SIL Open Font License 1.1 ile lisanslıdır. Lisans metinleri `assets/fonts/` klasöründedir.
 
 Akademik bir projedir, tıbbi tanı yerine geçmez.
+
+## Ekip
+- Ali Alper Ünsal – 241041092
+- Ayça Engindeniz – 241041117
+- Irmak Altay – 241046010
+- Ecegüneş Dağ – 241046017
